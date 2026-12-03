@@ -20,11 +20,19 @@
 
 ## 应用截图
 
-<a href="./screenshots/calendar.png"><img src="./screenshots/calendar.png" alt="日历" width="230"></a>
-<a href="./screenshots/tasks.png"><img src="./screenshots/tasks.png" alt="待办" width="230"></a>
-<a href="./screenshots/widgets.png"><img src="./screenshots/widgets.png" alt="桌面小组件预览" width="230"></a>
+安卓真机截图，使用「液态玻璃 · 天蓝」风格。
 
-截图来自安卓模拟器，页面内容为示例。
+<p>
+<a href="./screenshots/calendar.jpg"><img src="./screenshots/calendar.jpg" alt="日历" width="230"></a>
+<a href="./screenshots/tasks.jpg"><img src="./screenshots/tasks.jpg" alt="待办" width="230"></a>
+<a href="./screenshots/timetable.png"><img src="./screenshots/timetable.png" alt="课表" width="230"></a>
+</p>
+
+<p>
+<a href="./screenshots/assistant.jpg"><img src="./screenshots/assistant.jpg" alt="新建任务" width="230"></a>
+<a href="./screenshots/hub-import.jpg"><img src="./screenshots/hub-import.jpg" alt="华中科技大学 HUB 导课" width="230"></a>
+<a href="./screenshots/profile.jpg"><img src="./screenshots/profile.jpg" alt="我的" width="230"></a>
+</p>
 
 ## 意见反馈
 
