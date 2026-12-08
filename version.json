@@ -1,5 +1,5 @@
 {
-  "versionCode": 72,
-  "version": "4.0.6",
-  "notes": "• AI 助手的回复支持 Markdown 排版，可显示标题、粗体、列表和表格。\n• 发出的图片在聊天气泡里显示缩略图，点开可看大图。\n• 附件支持 PDF 和新旧版 Word、Excel、PowerPoint。扫描版 PDF 可在手机上识别文字。"
+  "versionCode": 73,
+  "version": "4.0.7",
+  "notes": "• 缩小安装包。扫描版 PDF 的页面会转成图片，由所选的支持识图的 AI 模型读取。"
 }
